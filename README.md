@@ -1,8 +1,8 @@
 ### Hi, I'm Dayeon (Lidia) Jung 👋
 Applied Statistics @ Konkuk University · Startup founder
-**Growth · Customer Research · Data Analysis**
+**Data Analysis · Customer Research · Growth**
 
-I find markets by talking to people and reading the numbers.
+From field data collection to decisions — I design the survey, collect the data, and turn it into a call.
 
 - 🗣 **150+ customer interviews** in Korea and the U.S. (UC Berkeley Haas TEX-Corps)
 - 📈 Turned **70 district-government interviews** into the core pitch → 10 awards, KRW 189M in funding
